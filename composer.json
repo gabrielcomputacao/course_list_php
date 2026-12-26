@@ -1,0 +1,22 @@
+{
+    "name": "gabriel/course_list",
+    "authors": [
+        {
+            "name": "Gabriel Henrique",
+            "email": "gabrielcomputacao@outlook.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Course\\Manage\\": "src/"
+        }
+    },
+    "require": {
+        "guzzlehttp/guzzle": "^8.8",
+        "symfony/dom-crawler": "^8.2",
+        "symfony/css-selector": "^8.2"
+    },
+    "require-dev": {
+        "squizlabs/php_codesniffer": "*"
+    }
+}
