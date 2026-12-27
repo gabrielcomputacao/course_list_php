@@ -31,5 +31,5 @@
             "@phan"
         ]
     },
-    "bin": "coursebin"
+    "bin": ["coursebin.php"]
 }
