@@ -15,13 +15,13 @@ $clientGuzzle = new Client([
 
 $client = new HttpGuzzle($clientGuzzle);
 
-$html = $client->getHtml("GET", "/cursos-online-back-end");
+$html = (string) $client->getHtml("GET", "/cursos-online-back-end");
 $crawler = new Crawler($html);
 
 $mainCrawler = new MainCrawler($crawler);
 
 $arrayList = $mainCrawler->getList();
 
-for($i =0 ; $i < 10 ; $i++){
+for ($i = 0; $i < 10; $i++) {
     echo $arrayList[$i] . PHP_EOL;
 }
