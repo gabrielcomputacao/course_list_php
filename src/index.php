@@ -3,6 +3,7 @@
 require "vendor/autoload.php";
 
 use Course\Manage\Model\HttpGuzzle;
+use Course\Manage\Model\Main;
 use Course\Manage\Model\MainCrawler;
 use GuzzleHttp\Client;
 use Symfony\Component\DomCrawler\Crawler;
@@ -22,6 +23,10 @@ $mainCrawler = new MainCrawler($crawler);
 
 $arrayList = $mainCrawler->getList();
 
-for ($i = 0; $i < 10; $i++) {
+/* for ($i = 0; $i < 10; $i++) {
     echo $arrayList[$i] . PHP_EOL;
 }
+ */
+$main = new Main($clientGuzzle);
+
+$main->execute("GET", "/cursos-online-back-end");
